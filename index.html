@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a22">
+  <meta name="description" content="Explore Chemical Engineering research in Florida with STEM Tree, a free open-source guide for curious high school students.">
+  <title>STEM Tree — Florida ChemE v1</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="STEM Tree home"><span class="brand-mark" aria-hidden="true">✳</span><span>STEM<span class="brand-light">Tree</span></span><small>FLORIDA CHEME · V1</small></a>
+    <nav aria-label="Main navigation"><a href="#explore">Explore Tree</a><a href="#labs">Florida Labs</a><a href="#about">About</a></nav>
+    <a class="suggest-link" href="mailto:hello@example.org?subject=Suggest%20a%20lab" aria-label="GitHub and suggest a lab placeholder">GitHub / Suggest a Lab <span aria-hidden="true">↗</span></a>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-copy"><p class="eyebrow"><span></span> A research field guide for curious minds</p>
+        <h1>Follow a question.<br><em>Find your branch.</em></h1>
+        <p class="hero-intro">A free, student-friendly way to explore Chemical Engineering research and the people asking big questions in Florida.</p>
+        <p class="hero-note">Starting with Florida ChemE. Growing across STEM majors and states.</p>
+        <a class="button button-primary" href="#explore">Explore the tree <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="glow"></div><svg viewBox="0 0 440 390" role="presentation"><path class="trunk" d="M221 360 C212 300 232 260 218 205 C204 152 224 111 220 58 M218 208 C170 185 151 154 124 111 M220 174 C269 153 295 115 320 75 M216 254 C168 246 126 225 85 197 M222 249 C271 240 317 212 359 178 M220 144 C190 118 174 85 169 53 M226 125 C248 96 265 68 268 35"/><path class="twig" d="M124 111l-14-33m14 33 29-17m191-19 20-23m-20 23-29-8M85 197l-8-35m8 35-33 8m307-27 24-30m-24 30 9 31M169 53l-18-20m18 20 18-19m81 1 16-23m-16 23-21-14"/></svg><span class="star star-a">✦</span><span class="star star-b">✧</span><span class="star star-c">✦</span><span class="art-caption">A small seed of curiosity<br>can grow into a whole world.</span></div>
+    </section>
+    <section class="explore-section" id="explore">
+      <div class="section-heading"><div><p class="eyebrow">01 / Map the possibilities</p><h2>The World STEM Tree</h2><p class="section-lede">Start at the trunk, then follow a branch into the questions that catch your eye.</p></div><span class="edition-pill">FIELD GUIDE · 01</span></div>
+      <div class="tree-panel"><div class="tree-panel-top"><span class="tree-live"><i></i> INTERACTIVE FIELD MAP</span><span>Choose a branch to explore</span></div><div class="tree-map" id="tree-map" aria-label="Interactive STEM subject tree"></div><div class="tree-hint"><span aria-hidden="true">↳</span> Chemical Engineering is the first growing branch. Other fields are on the way.</div></div>
+      <div class="path-row"><div><span class="path-label">YOUR PATH</span><nav id="breadcrumb" aria-label="Selected research path"></nav></div><button id="reset-tree" class="text-button" type="button">All ChemE labs <span aria-hidden="true">↗</span></button></div>
+    </section>
+    <section class="labs-section" id="labs"><div class="section-heading labs-heading"><div><p class="eyebrow">02 / Meet the people behind the questions</p><h2>Florida research groups</h2><p class="section-lede">A starting point for your curiosity. Always follow links to confirm current work and details.</p></div><span class="result-count" id="result-count" aria-live="polite"></span></div>
+      <form class="filter-bar" id="filters" role="search"><label class="search-field"><span class="sr-only">Search labs, people, keywords, or papers</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search labs, professors, or a question…" autocomplete="off"></label><label class="select-field"><span>UNIVERSITY</span><select id="university"><option value="all">All Florida</option><option>UF</option><option>FSU</option><option>USF</option><option>Florida Tech</option><option>FAMU</option></select></label><label class="select-field"><span>SORT BY</span><select id="sort"><option value="recent">Most recent paper</option><option value="university">University A–Z</option></select></label></form>
+      <div class="active-filter" id="active-filter" hidden></div><div class="lab-grid" id="lab-grid"></div><div class="empty-state" id="empty-state" hidden><span aria-hidden="true">✳</span><h3>No branches found yet</h3><p>Try another search or clear a filter to see more research groups.</p><button class="button button-secondary" id="clear-filters" type="button">Clear filters</button></div>
+    </section>
+    <section class="about-section" id="about"><div class="about-icon" aria-hidden="true">✳</div><div class="about-copy"><p class="eyebrow">A note before you reach out</p><h2>Curiosity grows best<br>with good guidance.</h2><p>STEM Tree is a free, open-source student guide. It has no accounts, logins, or personal data collection, and it does not list paid research brokerage programs.</p><div class="disclaimer"><strong>Keep this in mind</strong><p>Active publishing does not guarantee open high school lab spots. Always verify official university .edu policies and consult a parent, guardian, or teacher before reaching out to labs.</p></div></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">✳</span><span>STEM<span class="brand-light">Tree</span></span></a><p>Plant a question. Follow where it leads.</p><span>FREE · OPEN SOURCE · STUDENT FIRST</span><a class="back-top" href="#top">Back to top ↑</a></footer>
+</body>
+</html>
