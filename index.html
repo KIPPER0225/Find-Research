@@ -3,41 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101a22">
-  <meta name="description" content="Explore Chemical Engineering research in Florida with STEM Tree, a free open-source guide for curious high school students.">
+  <meta name="theme-color" content="#090D12">
+  <meta name="description" content="Explore Florida Chemical Engineering research through an interactive STEM Tree. Free, open-source, and designed for curious high school students.">
   <title>STEM Tree — Florida ChemE v1</title>
   <link rel="stylesheet" href="styles.css">
   <script src="data.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="STEM Tree home"><span class="brand-mark" aria-hidden="true">✳</span><span>STEM<span class="brand-light">Tree</span></span><small>FLORIDA CHEME · V1</small></a>
-    <nav aria-label="Main navigation"><a href="#explore">Explore Tree</a><a href="#labs">Florida Labs</a><a href="#about">About</a></nav>
-    <a class="suggest-link" href="mailto:hello@example.org?subject=Suggest%20a%20lab" aria-label="GitHub and suggest a lab placeholder">GitHub / Suggest a Lab <span aria-hidden="true">↗</span></a>
+  <a class="skip-link" href="#labs">Skip to labs and papers</a>
+  <header class="topbar" id="top">
+    <a class="brand" href="#tree" aria-label="STEM Tree home"><span class="brand-glyph" aria-hidden="true">✳</span><span>STEM Tree</span><small>FL CHEME V1</small></a>
+    <nav class="top-nav" aria-label="Main navigation"><a href="#tree" aria-current="page">Tree</a><a href="#labs">Labs</a><a href="#about">About</a></nav>
+    <a class="suggest-link" href="mailto:hello@example.org?subject=Suggest%20a%20lab">GitHub <span aria-hidden="true">/</span> Suggest lab <span aria-hidden="true">↗</span></a>
   </header>
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-copy"><p class="eyebrow"><span></span> A research field guide for curious minds</p>
-        <h1>Follow a question.<br><em>Find your branch.</em></h1>
-        <p class="hero-intro">A free, student-friendly way to explore Chemical Engineering research and the people asking big questions in Florida.</p>
-        <p class="hero-note">Starting with Florida ChemE. Growing across STEM majors and states.</p>
-        <a class="button button-primary" href="#explore">Explore the tree <span aria-hidden="true">↓</span></a>
+  <main>
+    <section class="atlas" id="tree" aria-labelledby="atlas-title">
+      <div class="atlas-heading">
+        <div class="atlas-copy"><p class="eyebrow"><span class="signal-dot"></span> FLORIDA RESEARCH ATLAS <span class="eyebrow-sep">/</span> 01</p><h1 id="atlas-title">Florida Chemical Engineering Research Atlas</h1><p>Select a branch to filter Florida lab samples and explore recent papers.</p></div>
+        <div class="atlas-key" aria-label="Tree legend"><span><i class="key-live"></i> Active branch</span><span><i class="key-muted"></i> Growing soon</span></div>
       </div>
-      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="glow"></div><svg viewBox="0 0 440 390" role="presentation"><path class="trunk" d="M221 360 C212 300 232 260 218 205 C204 152 224 111 220 58 M218 208 C170 185 151 154 124 111 M220 174 C269 153 295 115 320 75 M216 254 C168 246 126 225 85 197 M222 249 C271 240 317 212 359 178 M220 144 C190 118 174 85 169 53 M226 125 C248 96 265 68 268 35"/><path class="twig" d="M124 111l-14-33m14 33 29-17m191-19 20-23m-20 23-29-8M85 197l-8-35m8 35-33 8m307-27 24-30m-24 30 9 31M169 53l-18-20m18 20 18-19m81 1 16-23m-16 23-21-14"/></svg><span class="star star-a">✦</span><span class="star star-b">✧</span><span class="star star-c">✦</span><span class="art-caption">A small seed of curiosity<br>can grow into a whole world.</span></div>
+      <div class="tree-viewport" id="tree-viewport">
+        <div class="tree-scene" id="tree-scene" aria-label="Interactive World STEM Tree">
+          <svg class="tree-svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="tree-title tree-description">
+            <title id="tree-title">World STEM Tree</title><desc id="tree-description">A branching map of STEM majors. Select Chemical Engineering or one of its sub-disciplines to filter research below.</desc>
+            <defs>
+              <linearGradient id="trunk-gradient" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#1c3437"/><stop offset=".5" stop-color="#174a48"/><stop offset="1" stop-color="#111820"/></linearGradient>
+              <filter id="branch-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <g class="tree-depth tree-depth-back" aria-hidden="true">
+              <path d="M594 654 C555 581 628 526 595 456 C570 403 584 342 602 293 C625 231 588 179 615 88"/>
+              <path d="M593 475 C529 452 430 440 322 423 M591 424 C542 383 467 322 344 257 M602 375 C672 340 762 282 865 245 M602 462 C686 435 775 417 873 407"/>
+              <path d="M473 390 C431 334 376 248 302 170 M473 390 C473 327 478 230 482 139 M473 390 C534 322 612 233 669 151 M473 390 C598 349 706 266 817 199 M473 390 C636 379 819 330 941 306"/>
+              <path d="M322 423 C285 385 258 365 219 351 M344 257 C298 230 263 216 220 210 M865 245 C913 223 946 208 987 179 M873 407 C913 439 938 461 967 490 M302 170 C285 142 265 125 242 111 M482 139 C470 108 463 85 463 59 M669 151 C697 119 720 94 747 80 M817 199 C856 175 878 147 895 119 M941 306 C982 291 1009 269 1038 240"/>
+            </g>
+            <g class="tree-depth tree-depth-front" aria-hidden="true">
+              <path class="trunk-line" d="M594 654 C555 581 628 526 595 456 C570 403 584 342 602 293 C625 231 588 179 615 88"/>
+              <path d="M593 475 C529 452 430 440 322 423 M591 424 C542 383 467 322 344 257 M602 375 C672 340 762 282 865 245 M602 462 C686 435 775 417 873 407"/>
+              <path class="active-cable" data-major-path="chemical-engineering" d="M473 390 C431 334 376 248 302 170 M473 390 C473 327 478 230 482 139 M473 390 C534 322 612 233 669 151 M473 390 C598 349 706 266 817 199 M473 390 C636 379 819 330 941 306"/>
+              <path d="M322 423 C285 385 258 365 219 351 M344 257 C298 230 263 216 220 210 M865 245 C913 223 946 208 987 179 M873 407 C913 439 938 461 967 490 M302 170 C285 142 265 125 242 111 M482 139 C470 108 463 85 463 59 M669 151 C697 119 720 94 747 80 M817 199 C856 175 878 147 895 119 M941 306 C982 291 1009 269 1038 240"/>
+            </g>
+            <g class="tree-seeds" aria-hidden="true"><circle cx="615" cy="88" r="4"/><circle cx="242" cy="111" r="3"/><circle cx="463" cy="59" r="3"/><circle cx="747" cy="80" r="3"/><circle cx="895" cy="119" r="3"/><circle cx="1038" cy="240" r="3"/></g>
+          </svg>
+          <div class="tree-nodes" id="tree-nodes"></div>
+        </div>
+        <div class="tree-mobile-hint" aria-hidden="true">Swipe sideways to trace the branches <span>↔</span></div>
+        <div class="tree-status">
+          <div class="path-block"><span class="status-label">PATH</span><nav id="breadcrumb" aria-label="Selected research path"></nav></div>
+          <p class="status-match" id="result-count" aria-live="polite"></p>
+          <button id="reset-tree" class="reset-button" type="button">Reset <span aria-hidden="true">↺</span></button>
+        </div>
+      </div>
     </section>
-    <section class="explore-section" id="explore">
-      <div class="section-heading"><div><p class="eyebrow">01 / Map the possibilities</p><h2>The World STEM Tree</h2><p class="section-lede">Start at the trunk, then follow a branch into the questions that catch your eye.</p></div><span class="edition-pill">FIELD GUIDE · 01</span></div>
-      <div class="tree-panel"><div class="tree-panel-top"><span class="tree-live"><i></i> INTERACTIVE FIELD MAP</span><span>Choose a branch to explore</span></div><div class="tree-map" id="tree-map" aria-label="Interactive STEM subject tree"></div><div class="tree-hint"><span aria-hidden="true">↳</span> Chemical Engineering is the first growing branch. Other fields are on the way.</div></div>
-      <div class="path-row"><div><span class="path-label">YOUR PATH</span><nav id="breadcrumb" aria-label="Selected research path"></nav></div><button id="reset-tree" class="text-button" type="button">All ChemE labs <span aria-hidden="true">↗</span></button></div>
+    <section class="workspace" id="labs" aria-labelledby="labs-title">
+      <form class="control-bar" id="filters" role="search">
+        <label class="search-field"><span aria-hidden="true">⌕</span><span class="sr-only">Search labs, professors, keywords, and papers</span><input id="search" type="search" placeholder="Search labs, people, or papers…" autocomplete="off"></label>
+        <label class="control-select"><span>UNIVERSITY</span><select id="university"><option value="all">All FL</option><option>UF</option><option>FSU</option><option>USF</option><option>Florida Tech</option><option>FAMU</option></select></label>
+        <label class="control-select sort-select"><span>SORT</span><select id="sort"><option value="recent">Most Recent</option><option value="university">University A–Z</option></select></label>
+        <div class="chip-scroll" id="discipline-chips" aria-label="Filter by sub-discipline"></div>
+      </form>
+      <div class="results-heading"><div><p class="eyebrow">RESEARCH GROUPS <span class="eyebrow-sep">/</span> FLORIDA</p><h2 id="labs-title">Labs &amp; papers</h2></div><p class="results-note">Sample records · verify links and openings with each university</p></div>
+      <div class="active-filter" id="active-filter" hidden></div>
+      <div class="lab-grid" id="lab-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><span class="empty-mark" aria-hidden="true">○</span><div><h3>No matching research yet</h3><p>Try another branch or clear the filters.</p></div><button class="reset-button" id="clear-filters" type="button">Clear filters</button></div>
     </section>
-    <section class="labs-section" id="labs"><div class="section-heading labs-heading"><div><p class="eyebrow">02 / Meet the people behind the questions</p><h2>Florida research groups</h2><p class="section-lede">A starting point for your curiosity. Always follow links to confirm current work and details.</p></div><span class="result-count" id="result-count" aria-live="polite"></span></div>
-      <form class="filter-bar" id="filters" role="search"><label class="search-field"><span class="sr-only">Search labs, people, keywords, or papers</span><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search labs, professors, or a question…" autocomplete="off"></label><label class="select-field"><span>UNIVERSITY</span><select id="university"><option value="all">All Florida</option><option>UF</option><option>FSU</option><option>USF</option><option>Florida Tech</option><option>FAMU</option></select></label><label class="select-field"><span>SORT BY</span><select id="sort"><option value="recent">Most recent paper</option><option value="university">University A–Z</option></select></label></form>
-      <div class="active-filter" id="active-filter" hidden></div><div class="lab-grid" id="lab-grid"></div><div class="empty-state" id="empty-state" hidden><span aria-hidden="true">✳</span><h3>No branches found yet</h3><p>Try another search or clear a filter to see more research groups.</p><button class="button button-secondary" id="clear-filters" type="button">Clear filters</button></div>
-    </section>
-    <section class="about-section" id="about"><div class="about-icon" aria-hidden="true">✳</div><div class="about-copy"><p class="eyebrow">A note before you reach out</p><h2>Curiosity grows best<br>with good guidance.</h2><p>STEM Tree is a free, open-source student guide. It has no accounts, logins, or personal data collection, and it does not list paid research brokerage programs.</p><div class="disclaimer"><strong>Keep this in mind</strong><p>Active publishing does not guarantee open high school lab spots. Always verify official university .edu policies and consult a parent, guardian, or teacher before reaching out to labs.</p></div></div></section>
+    <footer class="footer" id="about"><div class="footer-brand"><span class="brand-glyph" aria-hidden="true">✳</span><strong>STEM Tree</strong><span>FREE · OPEN SOURCE · NO ACCOUNTS</span></div><p>Fictional lab samples pending verification. Active publishing does not guarantee high school lab openings. Verify university .edu policies and consult a parent, guardian, or teacher before contacting labs. No paid research brokerage programs.</p><a href="#top">Top ↑</a></footer>
   </main>
-  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">✳</span><span>STEM<span class="brand-light">Tree</span></span></a><p>Plant a question. Follow where it leads.</p><span>FREE · OPEN SOURCE · STUDENT FIRST</span><a class="back-top" href="#top">Back to top ↑</a></footer>
 </body>
 </html>
