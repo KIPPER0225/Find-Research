@@ -44,11 +44,3 @@ Built with **Vanilla HTML, CSS, and JavaScript** for fast loading, simplicity, a
 * `app.js` — Interactive tree filtering, search/sort logic, and expandable paper breakdowns.
 
 ---
-
-## Getting Started (Run Locally)
-
-No installations, package managers, or build steps are required.
-
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/KIPPER0225/Find-Research.git](https://github.com/KIPPER0225/Find-Research.git)
