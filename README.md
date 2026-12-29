@@ -20,7 +20,7 @@ University department pages are often cluttered, inconsistent, and hard for high
 * **Target Audience:** High school students curious about STEM research.
 * **Initial Major:** Chemical Engineering.
 * **Initial Region:** Florida universities (with plans to expand to additional states and STEM disciplines over time).
-* **Data Strategy:** Curated starter dataset stored locally in `data.js`, verified against official `.edu` university and lab pages.
+* **Data Strategy:** `data.js` contains clearly labeled fictional lab samples and a starter shelf for three supplied papers; verify university, lab, and paper metadata before publication.
 * **Cost & Access:** Free, open-source, and completely account-free.
 
 ---
@@ -44,3 +44,9 @@ Built with **Vanilla HTML, CSS, and JavaScript** for fast loading, simplicity, a
 * `app.js` — Interactive tree filtering, search/sort logic, and expandable paper breakdowns.
 
 ---
+
+## Run locally and verify before publishing
+
+Open `index.html` in a modern browser. The prototype uses plain HTML, CSS, and JavaScript with no build step, backend, logins, or personal data collection. Paper links point to public publisher or conference pages; source PDF files are not bundled.
+
+The lab names, people, university associations, descriptions, dates, and lab links are fictional sample data. Verify them against official university `.edu` pages before publication. Confirm paper authors, publication records, and summaries against each source. Active publishing does not guarantee high school lab openings; students should verify university policies and consult a parent, guardian, or teacher before contacting labs. The project is free and open source and does not list paid research brokerage programs.
